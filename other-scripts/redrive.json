@@ -1,0 +1,4 @@
+{
+  "deadLetterTargetArn": "arn:aws:sqs:us-east-1:539861825442:DiningRequestDLQ",
+  "maxReceiveCount": "3"
+}
